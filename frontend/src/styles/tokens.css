@@ -1,0 +1,114 @@
+/* ==========================================================================
+   NETRA Design Tokens — PIXORA-Inspired Dark Cybersecurity SOC Theme
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Core Surfaces */
+  --bg-canvas: #08090D;
+  --bg-surface: #101218;
+  --bg-card: #151922;
+  --bg-elevated: #1B202B;
+  --bg-hover: #212735;
+  --bg-input: #0D1016;
+
+  /* Brand & Accent */
+  --accent-gold: #D6B77A;
+  --accent-gold-soft: rgba(214, 183, 122, 0.14);
+  --accent-gold-border: rgba(214, 183, 122, 0.34);
+  --accent-cyan: #36C5F0;
+  --accent-cyan-soft: rgba(54, 197, 240, 0.13);
+  --accent-cyan-border: rgba(54, 197, 240, 0.32);
+
+  /* Semantic Status */
+  --status-success: #35C98A;
+  --status-success-soft: rgba(53, 201, 138, 0.13);
+  --status-warning: #E8AA48;
+  --status-warning-soft: rgba(232, 170, 72, 0.14);
+  --status-critical: #F05B64;
+  --status-critical-soft: rgba(240, 91, 100, 0.14);
+  --status-info: #36C5F0;
+  --status-info-soft: rgba(54, 197, 240, 0.13);
+
+  /* Typography */
+  --text-primary: #F4F5F7;
+  --text-secondary: #9299A7;
+  --text-muted: #666E7D;
+  --text-inverse: #08090D;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(244, 245, 247, 0.07);
+  --border-default: rgba(244, 245, 247, 0.12);
+  --border-strong: rgba(244, 245, 247, 0.20);
+
+  /* Shadows */
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-elevated: 0 18px 44px rgba(0, 0, 0, 0.56);
+  --shadow-gold-glow: 0 0 0 1px rgba(214, 183, 122, 0.25), 0 8px 24px rgba(214, 183, 122, 0.08);
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii & Spacing */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --space-card: 20px;
+  --space-grid: 16px;
+  --sidebar-width: 256px;
+  --sidebar-collapsed: 72px;
+  --topbar-height: 64px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 150ms;
+  --t-normal: 220ms;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-canvas: #F3F4F7;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F8F9FB;
+  --bg-hover: #ECEFF4;
+  --bg-input: #F6F7FA;
+
+  --accent-gold: #9E7B34;
+  --accent-gold-soft: rgba(158, 123, 52, 0.12);
+  --accent-gold-border: rgba(158, 123, 52, 0.35);
+  --accent-cyan: #0B87B3;
+  --accent-cyan-soft: rgba(11, 135, 179, 0.12);
+  --accent-cyan-border: rgba(11, 135, 179, 0.3);
+
+  --status-success: #169862;
+  --status-success-soft: rgba(22, 152, 98, 0.12);
+  --status-warning: #B77914;
+  --status-warning-soft: rgba(183, 121, 20, 0.12);
+  --status-critical: #D1343F;
+  --status-critical-soft: rgba(209, 52, 63, 0.12);
+
+  --text-primary: #11141C;
+  --text-secondary: #4E5668;
+  --text-muted: #768094;
+  --text-inverse: #FFFFFF;
+
+  --border-subtle: rgba(17, 20, 28, 0.08);
+  --border-default: rgba(17, 20, 28, 0.13);
+  --border-strong: rgba(17, 20, 28, 0.22);
+
+  --shadow-card: 0 4px 16px rgba(17, 20, 28, 0.06);
+  --shadow-elevated: 0 12px 32px rgba(17, 20, 28, 0.12);
+}
+
+[data-density='compact'] {
+  --space-card: 14px;
+  --space-grid: 12px;
+  --topbar-height: 56px;
+}
