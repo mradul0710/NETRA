@@ -182,7 +182,7 @@ export default function ReportsPage() {
           <Button
             variant="primary"
             onClick={() => {
-              exportToCsv(reportPayload, `netra-${reportType}-${reportDate}.csv`);
+              exportToCsv([...reportPayload], `netra-${reportType}-${reportDate}.csv`);
               addToast({ title: 'Report exported as CSV', tone: 'success' });
             }}
           >
