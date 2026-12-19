@@ -38,3 +38,7 @@ logs/
 Thumbs.db
 coverage/
 frontend/coverage/
+
+# TypeScript generated files
+*.tsbuildinfo
+frontend/vite.config.d.ts
